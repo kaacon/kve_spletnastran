@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Spletna stran</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f3f8;
+            color: #222;
+        }
+
+        header {
+            background-color: #2b3a67;
+            color: #f0f3f8;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #2b3a67;
+            border-bottom: 2px solid #2b3a67;
+            padding-bottom: 5px;
+        }
+
+        .contact-info, .skills, .education, .experience {
+            list-style: none;
+            padding: 0;
+        }
+
+        .contact-info li, .skills li, .education li, .experience li {
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: #4056a1;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #2b3a67;
+            color: #f0f3f8;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>{{username}}</h1>
+        <p>Fotograf | Grafični oblikovalec</p>
+    </header>
+
+    <div class="container">
+        <section id="contact">
+            <h2>Kontaktni podatki</h2>
+            <ul class="contact-info">
+                <li>Email: {{username}}@studio.com</li>
+                <li>Telefon: +386 41 987 654</li>
+                <li>Instagram: <a href="https://www.instagram.com/{{username}}">@{{username}}</a></li>
+            </ul>
+        </section>
+
+        <section id="about">
+            <h2>O meni</h2>
+            <p>Sem strasten fotograf in oblikovalec z očesom za detajle ter ljubeznijo do minimalističnega dizajna. Ustvarjam vizualne zgodbe, ki združujejo estetiko, emocije in zgodbo naročnika. Vedno iščem nove načine, kako ujeti svetlobo in ideje v okvir objektiva ali na platno ekrana.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Veščine</h2>
+            <ul class="skills">
+                <li>Adobe Photoshop, Lightroom, Illustrator</li>
+                <li>Fotografija (portreti, dogodki, narava)</li>
+                <li>Video montaža (Premiere Pro, DaVinci Resolve)</li>
+                <li>UX/UI oblikovanje</li>
+                <li>Osnove HTML & CSS</li>
+            </ul>
+        </section>
+
+        <section id="education">
+            <h2>Izobrazba</h2>
+            <ul class="education">
+                <li><strong>Univerza v Mariboru</strong> – Fakulteta za elektrotehniko, računalništvo in informatiko, smer Medijske komunikacije (2016–2020)</li>
+                <li><strong>Šola za oblikovanje</strong> – Ljubljana (2012–2016)</li>
+            </ul>
+        </section>
+
+        <section id="experience">
+            <h2>Delovne izkušnje</h2>
+            <ul class="experience">
+                <li><strong>Samostojni fotograf</strong> – 2020 - danes
+                    <ul>
+                        <li>Fotografiranje dogodkov, porok in portretov</li>
+                        <li>Urejanje in obdelava slik v profesionalnih orodjih</li>
+                    </ul>
+                </li>
+                <li><strong>Grafični oblikovalec, CreativeHub</strong> – 2018 - 2020
+                    <ul>
+                        <li>Oblikovanje logotipov, vizitk in promocijskih materialov</li>
+                        <li>Sodelovanje z marketing timom pri vizualnih kampanjah</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 {{username}} | Vse pravice pridržane</p>
+    </footer>
+
+</body>
+</html>
+
+
+</body>
+</html>
